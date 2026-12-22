@@ -349,7 +349,19 @@ class GeneralDataBox extends StatelessWidget {
       width: width, height: height, paddingVertical: kIsWeb ? 2.0 : 8.0, 
       child: Column(mainAxisSize: MainAxisSize.min, mainAxisAlignment: MainAxisAlignment.center, children: [
         Text('Datos Generales Jornada en Curso', textAlign: TextAlign.center, style: TextStyle(fontSize: kIsWeb ? 16 : 18, color: const Color.fromRGBO(207, 7, 7, 0.938), fontWeight: FontWeight.bold)), 
-        const SizedBox(height: 15), Table(columnWidths: const { 0: FlexColumnWidth(4.2), 1: FlexColumnWidth(5.8) }, defaultVerticalAlignment: TableCellVerticalAlignment.middle, children: [_buildDataRow('Número Jornada Actual', datos['numeroJornada']), _buildDataRow('Fecha Jornada Actual', datos['fecha']), _buildDataRow(esFallos ? 'Figuras Base Utilizadas' : 'Figuras Utilizadas', datos['figurasBase']), _buildDataRow(esFallos ? 'Apuestas Base Directas' : 'Total Apuestas Directas', datos['apuestasBaseDirectas']), _buildDataRow(esFallos ? 'Apuestas Base Reducidas' : 'Total Apuestas Reducidas', datos['apuestasBaseReducidas']), _buildDataRow(esFallos ? 'Número de Boletos Base' : 'Número de Boletos', datos['numeroBoletosBase']?.toString() ?? '')])
+        const SizedBox(height: 15),
+        Table(
+          columnWidths: const { 0: FlexColumnWidth(4.2), 1: FlexColumnWidth(5.8) },
+          defaultVerticalAlignment: TableCellVerticalAlignment.middle,
+          children: [
+            _buildDataRow('Número Jornada Actual', datos['numeroJornada']?.toString() ?? ''),
+            _buildDataRow('Fecha Jornada Actual', datos['fecha']?.toString() ?? ''),
+            _buildDataRow(esFallos ? 'Figuras Base Utilizadas' : 'Figuras Utilizadas', datos['figurasBase']?.toString() ?? ''),
+            _buildDataRow(esFallos ? 'Apuestas Base Directas' : 'Total Apuestas Directas', datos['apuestasBaseDirectas']?.toString() ?? ''),
+            _buildDataRow(esFallos ? 'Apuestas Base Reducidas' : 'Total Apuestas Reducidas', datos['apuestasBaseReducidas']?.toString() ?? ''),
+            _buildDataRow('Índices de Reducción', datos['indicesReduccionBase']?.toString() ?? ''),
+          ],
+        )
       ])
     );
   }
@@ -366,7 +378,19 @@ class FallosDataBox extends StatelessWidget {
       width: width, height: height, paddingVertical: kIsWeb ? 2.0 : 8.0, 
       child: Column(mainAxisSize: MainAxisSize.min, mainAxisAlignment: MainAxisAlignment.center, children: [
         Text('Datos Adicionales Sistema de Fallos', textAlign: TextAlign.center, style: TextStyle(fontSize: kIsWeb ? 16 : 18, color: const Color.fromRGBO(207, 7, 7, 0.938), fontWeight: FontWeight.bold)), 
-        const SizedBox(height: 15), Table(columnWidths: const { 0: FlexColumnWidth(4.2), 1: FlexColumnWidth(5.8) }, defaultVerticalAlignment: TableCellVerticalAlignment.middle, children: [_buildDataRow('Número de Variantes', datos['numeroVariantes']?.toString() ?? ''), _buildDataRow('Apuestas Directas Cubiertas', datos['apuestasDirectasCubiertas']?.toString() ?? ''), _buildDataRow('Total Figuras Globales', datos['totalFigurasGlobales'] ?? ''), _buildDataRow('Apuestas Directas Fallos', datos['apuestasDirectasFallos'] ?? ''), _buildDataRow('Apuestas Reducidas Fallos', datos['apuestasReducidasFallos'] ?? ''), _buildDataRow('Número de Boletos con Fallo', datos['numeroBoletosFallo']?.toString() ?? '')])
+        const SizedBox(height: 15),
+        Table(
+          columnWidths: const { 0: FlexColumnWidth(4.2), 1: FlexColumnWidth(5.8) },
+          defaultVerticalAlignment: TableCellVerticalAlignment.middle,
+          children: [
+            _buildDataRow('Número de Variantes', datos['numeroVariantes']?.toString() ?? ''),
+            _buildDataRow('Apuestas Directas Cubiertas', datos['apuestasDirectasCubiertas']?.toString() ?? ''),
+            _buildDataRow('Total Figuras Globales', datos['totalFigurasGlobales']?.toString() ?? ''),
+            _buildDataRow('Apuestas Directas Fallos', datos['apuestasDirectasFallos']?.toString() ?? ''),
+            _buildDataRow('Apuestas Reducidas Fallos', datos['apuestasReducidasFallos']?.toString() ?? ''),
+            _buildDataRow('Índices de Reducción', datos['indicesReduccionFallos']?.toString() ?? ''),
+          ],
+        )
       ])
     );
   }

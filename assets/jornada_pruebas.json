@@ -5,17 +5,17 @@
     "fecha": "10/10/2024",
     "figurasBase": "5 simples - 4 dobles - 5 triples",
     "apuestasBaseDirectas": "3.888 (19,75%)",
-    "apuestasBaseReducidas": "89 de 108 (Indice de Reducción: 93,60%)",
-    "numeroBoletosBase": 12,
+    "apuestasBaseReducidas": "89 de 108 (12 de 15 boletos)",
+    "indicesReduccionBase": "66,67% al 13 y 93,60% al 12",
     "totalApuestasBase": 89
   },
   "datosFallos": {
     "numeroVariantes": 4,
-    "apuestasDirectasCubiertas": 19683,
+    "apuestasDirectasCubiertas": "19.683 (100%)",
     "totalFigurasGlobales": "5 simples - 0 dobles - 9 triples",
     "apuestasDirectasFallos": "15.795 (80,25%)",
-    "apuestasReducidasFallos": "19 de 108 (Indice de Reducción: 44,88%)",
-    "numeroBoletosFallo": 3,
+    "apuestasReducidasFallos": "19 de 108 (3 de 15 boletos)",
+    "indicesReduccionFallos": "11,67% al 13 y 44,88% al 12",
     "totalApuestasFallos": 19
   },
   "partidos": [

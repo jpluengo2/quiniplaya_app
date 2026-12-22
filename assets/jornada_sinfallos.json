@@ -5,8 +5,8 @@
     "fecha": "14/04/2024",
     "figurasBase": "5 simples - 5 dobles - 4 triples",
     "apuestasBaseDirectas": "2.592 (Amplitud del Filtro: 100%)",
-    "apuestasBaseReducidas": "93 (Indice de Reducción: 100,00%)",
-    "numeroBoletosBase": 12,
+    "apuestasBaseReducidas": "93 (12 boletos)",
+    "indicesReduccionBase": "84,72% al 13 y 100% al 12",
     "totalApuestasBase": 93
   },
   "partidos": [
