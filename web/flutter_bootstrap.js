@@ -5,7 +5,7 @@
 if (window._flutter && _flutter.buildConfig && Array.isArray(_flutter.buildConfig.builds)) {
   _flutter.buildConfig.builds.forEach(function (build) {
     if (build && build.mainJsPath && build.mainJsPath.indexOf('?') === -1) {
-      build.mainJsPath = build.mainJsPath + '?v=1.1.0+2';
+      build.mainJsPath = build.mainJsPath + '?v=1.1.0-r2';
     }
   });
 }
