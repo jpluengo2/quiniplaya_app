@@ -330,11 +330,11 @@ class PresentationBox extends StatelessWidget {
     return GridItemContainer(
       width: width, height: height, paddingVertical: kIsWeb ? 2.0 : 8.0, 
       child: Column(mainAxisSize: MainAxisSize.min, mainAxisAlignment: MainAxisAlignment.center, children: [
-        Text('LA QUINIPLAYA MILLONARIA', textAlign: TextAlign.center, style: TextStyle(fontSize: kIsWeb ? 20 : 22, color: const Color.fromRGBO(207, 7, 7, 0.938), fontWeight: FontWeight.bold)), 
+        Text('LA QUINIPLAYA MILLONARIA', textAlign: TextAlign.center, style: TextStyle(fontSize: kIsWeb ? 26 : 22, color: const Color.fromRGBO(207, 7, 7, 0.938), fontWeight: FontWeight.bold)), 
         const SizedBox(height: 20), 
-        ClipRRect(borderRadius: BorderRadius.circular(8.0), child: Image.asset('assets/dadoqpr.png', height: 75, fit: BoxFit.cover)), 
+        ClipRRect(borderRadius: BorderRadius.circular(8.0), child: Image.asset('assets/dadoqpr.png', height: kIsWeb ? 100 : 75, fit: BoxFit.cover)), 
         const SizedBox(height: 20), 
-        Text('Sistema Combinatorio de Alto Rendimiento para Apuestas Deportivas', textAlign: TextAlign.center, style: TextStyle(fontSize: kIsWeb ? 12 : 14, color: const Color(0xFF080868), fontWeight: FontWeight.bold))
+        Text('Sistema Combinatorio de Alto Rendimiento para Apuestas Deportivas', textAlign: TextAlign.center, style: TextStyle(fontSize: kIsWeb ? 16 : 14, color: const Color(0xFF080868), fontWeight: FontWeight.bold))
       ])
     );
   }
@@ -348,7 +348,7 @@ class GeneralDataBox extends StatelessWidget {
     return GridItemContainer(
       width: width, height: height, paddingVertical: kIsWeb ? 2.0 : 8.0, 
       child: Column(mainAxisSize: MainAxisSize.min, mainAxisAlignment: MainAxisAlignment.center, children: [
-        Text('Datos Generales Jornada en Curso', textAlign: TextAlign.center, style: TextStyle(fontSize: kIsWeb ? 16 : 18, color: const Color.fromRGBO(207, 7, 7, 0.938), fontWeight: FontWeight.bold)), 
+        Text('Datos Generales Jornada en Curso', textAlign: TextAlign.center, style: TextStyle(fontSize: kIsWeb ? 22 : 18, color: const Color.fromRGBO(207, 7, 7, 0.938), fontWeight: FontWeight.bold)), 
         const SizedBox(height: 15),
         Table(
           columnWidths: const { 0: FlexColumnWidth(4.2), 1: FlexColumnWidth(5.8) },
@@ -366,7 +366,7 @@ class GeneralDataBox extends StatelessWidget {
     );
   }
   TableRow _buildDataRow(String label, String value) { 
-    return TableRow(children: [Padding(padding: EdgeInsets.symmetric(vertical: kIsWeb ? 2.0 : 2.0, horizontal: 8.0), child: Text(label, textAlign: TextAlign.right, style: TextStyle(color: Colors.black, fontWeight: FontWeight.bold, fontSize: kIsWeb ? 10 : 12))), Padding(padding: EdgeInsets.symmetric(vertical: kIsWeb ? 2.0 : 2.0, horizontal: 8.0), child: FittedBox(alignment: Alignment.centerLeft, fit: BoxFit.scaleDown, child: Text(value, textAlign: TextAlign.left, style: TextStyle(color: const Color(0xFF080868), fontWeight: FontWeight.bold, fontSize: kIsWeb ? 10 : 12))))]); 
+    return TableRow(children: [Padding(padding: EdgeInsets.symmetric(vertical: kIsWeb ? 4.0 : 2.0, horizontal: 8.0), child: Text(label, textAlign: TextAlign.right, style: TextStyle(color: Colors.black, fontWeight: FontWeight.bold, fontSize: kIsWeb ? 14 : 12))), Padding(padding: EdgeInsets.symmetric(vertical: kIsWeb ? 4.0 : 2.0, horizontal: 8.0), child: FittedBox(alignment: Alignment.centerLeft, fit: BoxFit.scaleDown, child: Text(value, textAlign: TextAlign.left, style: TextStyle(color: const Color(0xFF080868), fontWeight: FontWeight.bold, fontSize: kIsWeb ? 14 : 12))))]); 
   }
 }
 
@@ -377,7 +377,7 @@ class FallosDataBox extends StatelessWidget {
     return GridItemContainer(
       width: width, height: height, paddingVertical: kIsWeb ? 2.0 : 8.0, 
       child: Column(mainAxisSize: MainAxisSize.min, mainAxisAlignment: MainAxisAlignment.center, children: [
-        Text('Datos Adicionales Sistema de Fallos', textAlign: TextAlign.center, style: TextStyle(fontSize: kIsWeb ? 16 : 18, color: const Color.fromRGBO(207, 7, 7, 0.938), fontWeight: FontWeight.bold)), 
+        Text('Datos Adicionales Sistema de Fallos', textAlign: TextAlign.center, style: TextStyle(fontSize: kIsWeb ? 22 : 18, color: const Color.fromRGBO(207, 7, 7, 0.938), fontWeight: FontWeight.bold)), 
         const SizedBox(height: 15),
         Table(
           columnWidths: const { 0: FlexColumnWidth(4.2), 1: FlexColumnWidth(5.8) },
@@ -395,7 +395,7 @@ class FallosDataBox extends StatelessWidget {
     );
   }
   TableRow _buildDataRow(String label, String value) { 
-    return TableRow(children: [Padding(padding: EdgeInsets.symmetric(vertical: kIsWeb ? 2.0 : 2.0, horizontal: 8.0), child: Text(label, textAlign: TextAlign.right, style: TextStyle(color: Colors.black, fontWeight: FontWeight.bold, fontSize: kIsWeb ? 10 : 12))), Padding(padding: EdgeInsets.symmetric(vertical: kIsWeb ? 2.0 : 2.0, horizontal: 8.0), child: FittedBox(alignment: Alignment.centerLeft, fit: BoxFit.scaleDown, child: Text(value, textAlign: TextAlign.left, style: TextStyle(color: const Color(0xFF080868), fontWeight: FontWeight.bold, fontSize: kIsWeb ? 10 : 12))))]); 
+    return TableRow(children: [Padding(padding: EdgeInsets.symmetric(vertical: kIsWeb ? 4.0 : 2.0, horizontal: 8.0), child: Text(label, textAlign: TextAlign.right, style: TextStyle(color: Colors.black, fontWeight: FontWeight.bold, fontSize: kIsWeb ? 14 : 12))), Padding(padding: EdgeInsets.symmetric(vertical: kIsWeb ? 4.0 : 2.0, horizontal: 8.0), child: FittedBox(alignment: Alignment.centerLeft, fit: BoxFit.scaleDown, child: Text(value, textAlign: TextAlign.left, style: TextStyle(color: const Color(0xFF080868), fontWeight: FontWeight.bold, fontSize: kIsWeb ? 14 : 12))))]); 
   }
 }
 
@@ -414,16 +414,49 @@ class PronosticosBox extends StatelessWidget {
     }
 
     return GridItemContainer(
-      width: width, height: height, paddingHorizontal: kIsWeb ? 35.0 : 15.0, paddingVertical: kIsWeb ? 2.0 : 6.0,
+      width: width, height: height, paddingHorizontal: kIsWeb ? 35.0 : 15.0, paddingVertical: kIsWeb ? 12.0 : 6.0,
       child: Column(
         mainAxisAlignment: MainAxisAlignment.center,
         children: [
-      Expanded(child: Table(columnWidths: const { 0: FlexColumnWidth(4.5), 1: FlexColumnWidth(2.0), 2: FlexColumnWidth(2.0), 3: FlexColumnWidth(2.5) }, defaultVerticalAlignment: TableCellVerticalAlignment.middle, 
-        children: [
-          const TableRow(children: [SizedBox(height: 2.0), SizedBox(height: 2.0), SizedBox(height: 2.0), SizedBox(height: 2.0)]), 
-          ...List.generate(14, (index) => _buildPartidoRow(index, index < partidos.length ? partidos[index] : "Partido ${index+1}")), 
-          const TableRow(children: [SizedBox(height: 4.0), SizedBox(height: 4.0), SizedBox(height: 4.0), SizedBox(height: 4.0)]),
-        ]))])
+          if (kIsWeb) ...[
+            const Text('Pronósticos Resultados Escrutinio', textAlign: TextAlign.center, style: TextStyle(fontSize: 22, color: Color.fromRGBO(207, 7, 7, 0.938), fontWeight: FontWeight.bold)),
+            const SizedBox(height: 5),
+          ],
+          Expanded(
+            child: Table(
+              columnWidths: kIsWeb
+                ? const { 0: FlexColumnWidth(4.5), 1: FlexColumnWidth(1.8), 2: FlexColumnWidth(1.2), 3: FlexColumnWidth(2.5) }
+                : const { 0: FlexColumnWidth(4.5), 1: FlexColumnWidth(2.0), 2: FlexColumnWidth(2.0), 3: FlexColumnWidth(2.5) },
+              defaultVerticalAlignment: TableCellVerticalAlignment.middle, 
+              children: [
+                TableRow(children: [SizedBox(height: kIsWeb ? 8.0 : 2.0), SizedBox(height: kIsWeb ? 8.0 : 2.0), SizedBox(height: kIsWeb ? 8.0 : 2.0), SizedBox(height: kIsWeb ? 8.0 : 2.0)]), 
+                ...List.generate(14, (index) => _buildPartidoRow(index, index < partidos.length ? partidos[index] : "Partido ${index+1}")),
+                if (kIsWeb)
+                  TableRow(children: [
+                    const SizedBox(height: 15),
+                    Container(
+                      height: 22,
+                      alignment: Alignment.center,
+                      decoration: BoxDecoration(color: Colors.amber, border: Border.all(color: const Color(0xFF080868), width: 1)),
+                      child: Text("$totalAciertosPronostico Oros", style: const TextStyle(color: Color(0xFF080868), fontWeight: FontWeight.bold, fontSize: 12)),
+                    ),
+                    const SizedBox(height: 15),
+                    Padding(
+                      padding: const EdgeInsets.only(left: 8.0),
+                      child: Row(children: [
+                        Expanded(child: _buildBadge('0', isBlue: true)),
+                        const SizedBox(width: 4),
+                        Expanded(child: _buildBadge((recuentoGlobal[0] ?? 0).toString(), isBlue: false)),
+                      ]),
+                    ),
+                  ])
+                else
+                  const TableRow(children: [SizedBox(height: 4.0), SizedBox(height: 4.0), SizedBox(height: 4.0), SizedBox(height: 4.0)]),
+              ],
+            ),
+          ),
+        ],
+      ),
     );
   }
 
@@ -432,16 +465,16 @@ class PronosticosBox extends StatelessWidget {
 
     return TableRow(children: [
       Padding(
-        padding: EdgeInsets.symmetric(vertical: kIsWeb ? 3.5 : 3.0).copyWith(right: 25.0), 
+        padding: EdgeInsets.symmetric(vertical: kIsWeb ? 3.5 : 3.0).copyWith(right: kIsWeb ? 12.0 : 25.0), 
         child: FittedBox(
           alignment: Alignment.centerLeft,
           fit: BoxFit.scaleDown,
           child: Text(nombrePartido, style: TextStyle(color: const Color(0xFF080868), fontWeight: FontWeight.bold, fontSize: kIsWeb ? 13 : 21))
         )
       ), 
-      TableCell(verticalAlignment: TableCellVerticalAlignment.fill, child: Container(margin: const EdgeInsets.symmetric(horizontal: 5.0), decoration: BoxDecoration(color: Colors.redAccent, border: Border.all(color: Colors.redAccent, width: 0.5)), padding: const EdgeInsets.symmetric(horizontal: 4.0), child: Row(mainAxisAlignment: MainAxisAlignment.spaceEvenly, children: [Expanded(child: _buildSignoDin('1', pBase[0], pFallo[0], resultado)), Expanded(child: _buildSignoDin('X', pBase[1], pFallo[1], resultado)), Expanded(child: _buildSignoDin('2', pBase[2], pFallo[2], resultado))]))), 
-      Padding(padding: const EdgeInsets.symmetric(horizontal: 10.0), child: Container(height: kIsWeb ? 24 : 36, padding: const EdgeInsets.symmetric(horizontal: 4.0), decoration: BoxDecoration(color: Colors.amber, borderRadius: BorderRadius.circular(6.0), border: Border.all(color: Colors.black, width: 1.0)), child: DropdownButtonHideUnderline(child: DropdownButton<String>(value: resultado, isExpanded: true, isDense: true, icon: Icon(Icons.keyboard_arrow_down, color: Colors.black, size: kIsWeb ? 18 : 28), dropdownColor: Colors.white, borderRadius: BorderRadius.circular(12.0), alignment: Alignment.center, style: TextStyle(color: const Color(0xFF080868), fontWeight: FontWeight.bold, fontSize: kIsWeb ? 12 : 21), items: const [DropdownMenuItem(value: '0', alignment: Alignment.center, child: Text(' ')), DropdownMenuItem(value: '1', alignment: Alignment.center, child: Text('1')), DropdownMenuItem(value: 'X', alignment: Alignment.center, child: Text('X')), DropdownMenuItem(value: '2', alignment: Alignment.center, child: Text('2'))], onChanged: (val) { if (val != null) onResultadoChanged(index, val); })))), 
-      Padding(padding: const EdgeInsets.only(left: 15.0), child: Row(children: [Expanded(child: _buildBadge(categoria.toString(), isBlue: true)), const SizedBox(width: 4), Expanded(child: _buildBadge(recuentoGlobal[categoria].toString(), isBlue: false))]))]);
+      TableCell(verticalAlignment: TableCellVerticalAlignment.fill, child: Container(margin: EdgeInsets.symmetric(horizontal: kIsWeb ? 0.0 : 5.0), decoration: BoxDecoration(color: Colors.redAccent, border: Border.all(color: Colors.redAccent, width: 0.5)), padding: const EdgeInsets.symmetric(horizontal: 4.0), child: Row(mainAxisAlignment: MainAxisAlignment.spaceEvenly, children: [Expanded(child: _buildSignoDin('1', pBase[0], pFallo[0], resultado)), Expanded(child: _buildSignoDin('X', pBase[1], pFallo[1], resultado)), Expanded(child: _buildSignoDin('2', pBase[2], pFallo[2], resultado))]))), 
+      Padding(padding: EdgeInsets.symmetric(horizontal: kIsWeb ? 12.0 : 10.0), child: Container(height: kIsWeb ? 24 : 36, padding: const EdgeInsets.symmetric(horizontal: 4.0), decoration: BoxDecoration(color: Colors.amber, borderRadius: BorderRadius.circular(6.0), border: Border.all(color: Colors.black, width: 1.0)), child: DropdownButtonHideUnderline(child: DropdownButton<String>(value: resultado, isExpanded: true, isDense: true, icon: Icon(Icons.keyboard_arrow_down, color: Colors.black, size: kIsWeb ? 18 : 28), dropdownColor: Colors.white, borderRadius: BorderRadius.circular(12.0), alignment: Alignment.center, style: TextStyle(color: const Color(0xFF080868), fontWeight: FontWeight.bold, fontSize: kIsWeb ? 12 : 21), items: const [DropdownMenuItem(value: '0', alignment: Alignment.center, child: Text(' ')), DropdownMenuItem(value: '1', alignment: Alignment.center, child: Text('1')), DropdownMenuItem(value: 'X', alignment: Alignment.center, child: Text('X')), DropdownMenuItem(value: '2', alignment: Alignment.center, child: Text('2'))], onChanged: (val) { if (val != null) onResultadoChanged(index, val); })))), 
+      Padding(padding: EdgeInsets.only(left: kIsWeb ? 8.0 : 15.0), child: Row(children: [Expanded(child: _buildBadge(categoria.toString(), isBlue: true)), const SizedBox(width: 4), Expanded(child: _buildBadge(recuentoGlobal[categoria].toString(), isBlue: false))]))]);
   }
 
   Widget _buildSignoDin(String texto, String charBase, String charFallo, String resultado) {
@@ -450,7 +483,7 @@ class PronosticosBox extends StatelessWidget {
     if (resultado == '0') { if (isFallo) bgColor = const Color(0xFF6CF114); else if (isBase) bgColor = const Color(0xFF21F0F0); } else { if (isResultado) { if (isJugado) { bgColor = Colors.amber; textColor = const Color(0xFF080868); } else { bgColor = Colors.grey.shade400; textColor = const Color(0xFF080868); } } else { if (isJugado) { bgColor = Colors.redAccent; textColor = Colors.white; } else { bgColor = Colors.white; } } }
     return Container(
       height: kIsWeb ? 20 : 28, 
-      margin: const EdgeInsets.symmetric(horizontal: 3.5), 
+      margin: EdgeInsets.symmetric(horizontal: kIsWeb ? 1.5 : 3.5), 
       alignment: Alignment.center, 
       decoration: BoxDecoration(color: bgColor), 
       child: Text(texto, textAlign: TextAlign.center, style: TextStyle(color: textColor, fontWeight: isJugado ? FontWeight.bold : FontWeight.normal, fontSize: kIsWeb ? 11 : 19))
@@ -477,8 +510,8 @@ class _BoletoBoxState extends State<BoletoBox> {
     List<int> aciertosBoletoActual = [];
     for (int i = 0; i < apuestasEnEsteBoleto; i++) { String apuesta = widget.apuestas[startIndex + i]; int count = 0; for (int r = 0; r < 14; r++) { if (widget.resultados[r] != '0' && r < apuesta.length && apuesta[r] == widget.resultados[r]) count++; } aciertosBoletoActual.add(count); }
     return GridItemContainer(
-      width: widget.width, height: widget.height, paddingHorizontal: kIsWeb ? 35.0 : 5.0, paddingVertical: kIsWeb ? 2.0 : 4.0,
-      child: Column(children: [Row(children: [GestureDetector(behavior: HitTestBehavior.opaque, onTap: () => setState(() => currentTicket = (currentTicket - 1 + totalTickets) % totalTickets), child: Padding(padding: const EdgeInsets.symmetric(horizontal: 15.0, vertical: 2.0), child: Text('<<', style: TextStyle(fontSize: kIsWeb ? 28 : 38, color: const Color(0xFF080868), fontWeight: FontWeight.w900, letterSpacing: -2)))), const Spacer(), Text(widget.titulo, style: TextStyle(fontSize: kIsWeb ? 22 : 28, color: const Color.fromRGBO(207, 7, 7, 0.938), fontWeight: FontWeight.bold)), const Spacer(), GestureDetector(behavior: HitTestBehavior.opaque, onTap: () => setState(() => currentTicket = (currentTicket + 1) % totalTickets), child: Padding(padding: const EdgeInsets.symmetric(horizontal: 15.0, vertical: 2.0), child: Text('>>', style: TextStyle(fontSize: kIsWeb ? 28 : 38, color: const Color(0xFF080868), fontWeight: FontWeight.w900, letterSpacing: -2))))]), const SizedBox(height: 2), Expanded(child: Table(columnWidths: const { 0: FlexColumnWidth(1.2), 1: FlexColumnWidth(1.0), 2: FlexColumnWidth(1.0), 3: FlexColumnWidth(1.0), 4: FlexColumnWidth(1.0), 5: FlexColumnWidth(1.0), 6: FlexColumnWidth(1.0), 7: FlexColumnWidth(1.0), 8: FlexColumnWidth(1.0) }, defaultVerticalAlignment: TableCellVerticalAlignment.middle, children: [_buildTopHeaderRow(apuestasEnEsteBoleto, aciertosBoletoActual), ...List.generate(14, (index) => _buildBetRow(index + 1, apuestasEnEsteBoleto, startIndex)), _buildBottomHeaderRow(apuestasEnEsteBoleto, startIndex)]))])
+      width: widget.width, height: widget.height, paddingHorizontal: kIsWeb ? 35.0 : 5.0, paddingVertical: kIsWeb ? 12.0 : 4.0,
+      child: Column(children: [Row(children: [GestureDetector(behavior: HitTestBehavior.opaque, onTap: () => setState(() => currentTicket = (currentTicket - 1 + totalTickets) % totalTickets), child: Padding(padding: EdgeInsets.symmetric(horizontal: 15.0, vertical: kIsWeb ? 5.0 : 2.0), child: Text('<<', style: TextStyle(fontSize: kIsWeb ? 28 : 38, color: const Color(0xFF080868), fontWeight: FontWeight.w900, letterSpacing: -2)))), const Spacer(), Text(widget.titulo, style: TextStyle(fontSize: kIsWeb ? 22 : 28, color: const Color.fromRGBO(207, 7, 7, 0.938), fontWeight: FontWeight.bold)), const Spacer(), GestureDetector(behavior: HitTestBehavior.opaque, onTap: () => setState(() => currentTicket = (currentTicket + 1) % totalTickets), child: Padding(padding: EdgeInsets.symmetric(horizontal: 15.0, vertical: kIsWeb ? 5.0 : 2.0), child: Text('>>', style: TextStyle(fontSize: kIsWeb ? 28 : 38, color: const Color(0xFF080868), fontWeight: FontWeight.w900, letterSpacing: -2))))]), SizedBox(height: kIsWeb ? 15 : 2), Expanded(child: Table(columnWidths: const { 0: FlexColumnWidth(1.2), 1: FlexColumnWidth(1.0), 2: FlexColumnWidth(1.0), 3: FlexColumnWidth(1.0), 4: FlexColumnWidth(1.0), 5: FlexColumnWidth(1.0), 6: FlexColumnWidth(1.0), 7: FlexColumnWidth(1.0), 8: FlexColumnWidth(1.0) }, defaultVerticalAlignment: TableCellVerticalAlignment.middle, children: [_buildTopHeaderRow(apuestasEnEsteBoleto, aciertosBoletoActual), ...List.generate(14, (index) => _buildBetRow(index + 1, apuestasEnEsteBoleto, startIndex)), _buildBottomHeaderRow(apuestasEnEsteBoleto, startIndex)]))])
     );
   }
 
@@ -492,7 +525,7 @@ class _BoletoBoxState extends State<BoletoBox> {
       verticalAlignment: TableCellVerticalAlignment.fill, 
       child: Container(
         color: isOdd ? const Color(0xFFFF6347) : Colors.white, 
-        padding: EdgeInsets.symmetric(horizontal: 6.0, vertical: kIsWeb ? 2.5 : 2.5), 
+        padding: EdgeInsets.symmetric(horizontal: kIsWeb ? 2.0 : 6.0, vertical: 2.5), 
         child: Row(mainAxisAlignment: MainAxisAlignment.spaceEvenly, children: [_buildSmallSquare('1', isMarked: markedSymbol == '1', isOddColumn: isOdd, resultado: resultadoPartido), _buildSmallSquare('X', isMarked: markedSymbol == 'X', isOddColumn: isOdd, resultado: resultadoPartido), _buildSmallSquare('2', isMarked: markedSymbol == '2', isOddColumn: isOdd, resultado: resultadoPartido)])
       )
     ); 
@@ -504,7 +537,7 @@ class _BoletoBoxState extends State<BoletoBox> {
     Border? border = isOddColumn ? null : Border.all(color: Colors.redAccent, width: 1.0);
     return Expanded(
       child: Container(
-        margin: const EdgeInsets.symmetric(horizontal: 2.0, vertical: 1.5), 
+        margin: kIsWeb ? const EdgeInsets.symmetric(horizontal: 1.5) : const EdgeInsets.symmetric(horizontal: 2.0, vertical: 1.5), 
         alignment: Alignment.center, 
         decoration: BoxDecoration(color: bgColor, border: border), 
         child: FittedBox(fit: BoxFit.scaleDown, child: Text(text, textAlign: TextAlign.center, style: TextStyle(color: textColor, fontWeight: isMarked ? FontWeight.bold : FontWeight.normal, fontSize: kIsWeb ? 11 : 21)))
